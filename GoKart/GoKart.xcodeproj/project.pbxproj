@@ -1,0 +1,742 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0EB618FF2F03FC2700BBAB63 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0EB618FB2F03FC2700BBAB63 /* Assets.xcassets */; };
+		0EB619012F03FC2700BBAB63 /* GoKartApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB618FD2F03FC2700BBAB63 /* GoKartApp.swift */; };
+		0EB619082F0401A900BBAB63 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB619072F0401A900BBAB63 /* ContentView.swift */; };
+		0EB6190A2F0401B700BBAB63 /* OnBoardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB619092F0401B700BBAB63 /* OnBoardingView.swift */; };
+		0EB619152F0402E700BBAB63 /* OnBoardingPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB619142F0402E700BBAB63 /* OnBoardingPage.swift */; };
+		0EB619172F0406FF00BBAB63 /* OnBoardingPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB619162F0406FF00BBAB63 /* OnBoardingPageView.swift */; };
+		987867652F0E709B008656E1 /* MockUrlProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 987867642F0E709B008656E1 /* MockUrlProtocol.swift */; };
+		98A317702F0FAA97001A5EAF /* GoKartTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98A3176E2F0FAA97001A5EAF /* GoKartTests.swift */; };
+		98A317732F0FABEF001A5EAF /* CartviewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98A317722F0FABEF001A5EAF /* CartviewModel.swift */; };
+		98B3546A2F0CF0E3002C4DEA /* ProductService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B354692F0CF0E3002C4DEA /* ProductService.swift */; };
+		98B3546E2F0CF4FF002C4DEA /* ProductListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B3546D2F0CF4FF002C4DEA /* ProductListViewModel.swift */; };
+		98B354702F0D0216002C4DEA /* ProductDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B3546F2F0D0216002C4DEA /* ProductDetailView.swift */; };
+		98B354732F0D025E002C4DEA /* InfoRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B354722F0D025E002C4DEA /* InfoRow.swift */; };
+		98B354752F0D0284002C4DEA /* ReviewCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B354742F0D0284002C4DEA /* ReviewCard.swift */; };
+		98B354792F0D0487002C4DEA /* CartModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B354782F0D0487002C4DEA /* CartModel.swift */; };
+		98B3547B2F0D04FF002C4DEA /* CartViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B3547A2F0D04FF002C4DEA /* CartViewModel.swift */; };
+		98F704482F0CD6E30029273C /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F704472F0CD6E30029273C /* HomeView.swift */; };
+		98F7044A2F0CD74C0029273C /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F704492F0CD74C0029273C /* ProfileView.swift */; };
+		98F7044C2F0CD7DC0029273C /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F7044B2F0CD7DC0029273C /* CartView.swift */; };
+		98F7044F2F0CE3AD0029273C /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F7044E2F0CE3AD0029273C /* Constants.swift */; };
+		98F704512F0CEC760029273C /* ProductModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F704502F0CEC760029273C /* ProductModel.swift */; };
+		98F8D9B02F0E4C8700889499 /* Product+MockModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F8D9AF2F0E4C8700889499 /* Product+MockModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		98F8D99B2F0E4A0500889499 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0EB618DE2F03FB6500BBAB63 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0EB618E52F03FB6600BBAB63;
+			remoteInfo = GoKart;
+		};
+		98F8D9AA2F0E4A2D00889499 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0EB618DE2F03FB6500BBAB63 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0EB618E52F03FB6600BBAB63;
+			remoteInfo = GoKart;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0EB618E62F03FB6600BBAB63 /* GoKart.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoKart.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0EB618FB2F03FC2700BBAB63 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0EB618FD2F03FC2700BBAB63 /* GoKartApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoKartApp.swift; sourceTree = "<group>"; };
+		0EB619072F0401A900BBAB63 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0EB619092F0401B700BBAB63 /* OnBoardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnBoardingView.swift; sourceTree = "<group>"; };
+		0EB619142F0402E700BBAB63 /* OnBoardingPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnBoardingPage.swift; sourceTree = "<group>"; };
+		0EB619162F0406FF00BBAB63 /* OnBoardingPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnBoardingPageView.swift; sourceTree = "<group>"; };
+		987867642F0E709B008656E1 /* MockUrlProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockUrlProtocol.swift; sourceTree = "<group>"; };
+		98A3176E2F0FAA97001A5EAF /* GoKartTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoKartTests.swift; sourceTree = "<group>"; };
+		98A317722F0FABEF001A5EAF /* CartviewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartviewModel.swift; sourceTree = "<group>"; };
+		98B354692F0CF0E3002C4DEA /* ProductService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductService.swift; sourceTree = "<group>"; };
+		98B3546D2F0CF4FF002C4DEA /* ProductListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListViewModel.swift; sourceTree = "<group>"; };
+		98B3546F2F0D0216002C4DEA /* ProductDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailView.swift; sourceTree = "<group>"; };
+		98B354722F0D025E002C4DEA /* InfoRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoRow.swift; sourceTree = "<group>"; };
+		98B354742F0D0284002C4DEA /* ReviewCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewCard.swift; sourceTree = "<group>"; };
+		98B354782F0D0487002C4DEA /* CartModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartModel.swift; sourceTree = "<group>"; };
+		98B3547A2F0D04FF002C4DEA /* CartViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartViewModel.swift; sourceTree = "<group>"; };
+		98F704472F0CD6E30029273C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		98F704492F0CD74C0029273C /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		98F7044B2F0CD7DC0029273C /* CartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartView.swift; sourceTree = "<group>"; };
+		98F7044E2F0CE3AD0029273C /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		98F704502F0CEC760029273C /* ProductModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductModel.swift; sourceTree = "<group>"; };
+		98F8D9972F0E4A0500889499 /* GoKartTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoKartTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		98F8D9A42F0E4A2D00889499 /* GoKartUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoKartUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		98F8D9AF2F0E4C8700889499 /* Product+MockModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Product+MockModel.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		98F8D9A52F0E4A2D00889499 /* GoKartUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GoKartUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0EB618E32F03FB6600BBAB63 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98F8D9942F0E4A0500889499 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98F8D9A12F0E4A2D00889499 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0EB618DD2F03FB6500BBAB63 = {
+			isa = PBXGroup;
+			children = (
+				0EB618FE2F03FC2700BBAB63 /* GoKart */,
+				98A3176F2F0FAA97001A5EAF /* GoKartTests */,
+				98F8D9A52F0E4A2D00889499 /* GoKartUITests */,
+				0EB618E72F03FB6600BBAB63 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0EB618E72F03FB6600BBAB63 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0EB618E62F03FB6600BBAB63 /* GoKart.app */,
+				98F8D9972F0E4A0500889499 /* GoKartTests.xctest */,
+				98F8D9A42F0E4A2D00889499 /* GoKartUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0EB618FE2F03FC2700BBAB63 /* GoKart */ = {
+			isa = PBXGroup;
+			children = (
+				987867632F0E7078008656E1 /* MockHelper */,
+				98B354712F0D0246002C4DEA /* Helper */,
+				98B354682F0CF0D7002C4DEA /* Service */,
+				98F7044D2F0CE39B0029273C /* Constants */,
+				0EB619042F03FC4700BBAB63 /* ViewModel */,
+				0EB619032F03FC3B00BBAB63 /* Model */,
+				0EB619022F03FC2C00BBAB63 /* Views */,
+				0EB618FB2F03FC2700BBAB63 /* Assets.xcassets */,
+				0EB618FD2F03FC2700BBAB63 /* GoKartApp.swift */,
+			);
+			path = GoKart;
+			sourceTree = "<group>";
+		};
+		0EB619022F03FC2C00BBAB63 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0EB619072F0401A900BBAB63 /* ContentView.swift */,
+				0EB619092F0401B700BBAB63 /* OnBoardingView.swift */,
+				0EB619162F0406FF00BBAB63 /* OnBoardingPageView.swift */,
+				98F704472F0CD6E30029273C /* HomeView.swift */,
+				98F704492F0CD74C0029273C /* ProfileView.swift */,
+				98F7044B2F0CD7DC0029273C /* CartView.swift */,
+				98B3546F2F0D0216002C4DEA /* ProductDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		0EB619032F03FC3B00BBAB63 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				0EB619142F0402E700BBAB63 /* OnBoardingPage.swift */,
+				98F704502F0CEC760029273C /* ProductModel.swift */,
+				98B354782F0D0487002C4DEA /* CartModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		0EB619042F03FC4700BBAB63 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				98B3546D2F0CF4FF002C4DEA /* ProductListViewModel.swift */,
+				98B3547A2F0D04FF002C4DEA /* CartViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		987867632F0E7078008656E1 /* MockHelper */ = {
+			isa = PBXGroup;
+			children = (
+				98F8D9AF2F0E4C8700889499 /* Product+MockModel.swift */,
+				987867642F0E709B008656E1 /* MockUrlProtocol.swift */,
+			);
+			path = MockHelper;
+			sourceTree = "<group>";
+		};
+		98A3176F2F0FAA97001A5EAF /* GoKartTests */ = {
+			isa = PBXGroup;
+			children = (
+				98A317712F0FAAA0001A5EAF /* ViewModel */,
+				98A3176E2F0FAA97001A5EAF /* GoKartTests.swift */,
+			);
+			path = GoKartTests;
+			sourceTree = "<group>";
+		};
+		98A317712F0FAAA0001A5EAF /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				98A317722F0FABEF001A5EAF /* CartviewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		98B354682F0CF0D7002C4DEA /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				98B354692F0CF0E3002C4DEA /* ProductService.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		98B354712F0D0246002C4DEA /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				98B354722F0D025E002C4DEA /* InfoRow.swift */,
+				98B354742F0D0284002C4DEA /* ReviewCard.swift */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+		98F7044D2F0CE39B0029273C /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				98F7044E2F0CE3AD0029273C /* Constants.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0EB618E52F03FB6600BBAB63 /* GoKart */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0EB618F12F03FB6800BBAB63 /* Build configuration list for PBXNativeTarget "GoKart" */;
+			buildPhases = (
+				0EB618E22F03FB6600BBAB63 /* Sources */,
+				0EB618E32F03FB6600BBAB63 /* Frameworks */,
+				0EB618E42F03FB6600BBAB63 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GoKart;
+			packageProductDependencies = (
+			);
+			productName = GoKart;
+			productReference = 0EB618E62F03FB6600BBAB63 /* GoKart.app */;
+			productType = "com.apple.product-type.application";
+		};
+		98F8D9962F0E4A0500889499 /* GoKartTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 98F8D99F2F0E4A0500889499 /* Build configuration list for PBXNativeTarget "GoKartTests" */;
+			buildPhases = (
+				98F8D9932F0E4A0500889499 /* Sources */,
+				98F8D9942F0E4A0500889499 /* Frameworks */,
+				98F8D9952F0E4A0500889499 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				98F8D99C2F0E4A0500889499 /* PBXTargetDependency */,
+			);
+			name = GoKartTests;
+			packageProductDependencies = (
+			);
+			productName = GoKartTests;
+			productReference = 98F8D9972F0E4A0500889499 /* GoKartTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		98F8D9A32F0E4A2D00889499 /* GoKartUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 98F8D9AC2F0E4A2D00889499 /* Build configuration list for PBXNativeTarget "GoKartUITests" */;
+			buildPhases = (
+				98F8D9A02F0E4A2D00889499 /* Sources */,
+				98F8D9A12F0E4A2D00889499 /* Frameworks */,
+				98F8D9A22F0E4A2D00889499 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				98F8D9AB2F0E4A2D00889499 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				98F8D9A52F0E4A2D00889499 /* GoKartUITests */,
+			);
+			name = GoKartUITests;
+			packageProductDependencies = (
+			);
+			productName = GoKartUITests;
+			productReference = 98F8D9A42F0E4A2D00889499 /* GoKartUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0EB618DE2F03FB6500BBAB63 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					0EB618E52F03FB6600BBAB63 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					98F8D9962F0E4A0500889499 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 0EB618E52F03FB6600BBAB63;
+					};
+					98F8D9A32F0E4A2D00889499 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 0EB618E52F03FB6600BBAB63;
+					};
+				};
+			};
+			buildConfigurationList = 0EB618E12F03FB6500BBAB63 /* Build configuration list for PBXProject "GoKart" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0EB618DD2F03FB6500BBAB63;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0EB618E72F03FB6600BBAB63 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0EB618E52F03FB6600BBAB63 /* GoKart */,
+				98F8D9962F0E4A0500889499 /* GoKartTests */,
+				98F8D9A32F0E4A2D00889499 /* GoKartUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0EB618E42F03FB6600BBAB63 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0EB618FF2F03FC2700BBAB63 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98F8D9952F0E4A0500889499 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98F8D9A22F0E4A2D00889499 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0EB618E22F03FB6600BBAB63 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0EB619172F0406FF00BBAB63 /* OnBoardingPageView.swift in Sources */,
+				0EB619152F0402E700BBAB63 /* OnBoardingPage.swift in Sources */,
+				98B3546E2F0CF4FF002C4DEA /* ProductListViewModel.swift in Sources */,
+				98F8D9B02F0E4C8700889499 /* Product+MockModel.swift in Sources */,
+				0EB619082F0401A900BBAB63 /* ContentView.swift in Sources */,
+				98B354732F0D025E002C4DEA /* InfoRow.swift in Sources */,
+				98B354792F0D0487002C4DEA /* CartModel.swift in Sources */,
+				98B3547B2F0D04FF002C4DEA /* CartViewModel.swift in Sources */,
+				98F704482F0CD6E30029273C /* HomeView.swift in Sources */,
+				98F7044A2F0CD74C0029273C /* ProfileView.swift in Sources */,
+				0EB6190A2F0401B700BBAB63 /* OnBoardingView.swift in Sources */,
+				98F7044C2F0CD7DC0029273C /* CartView.swift in Sources */,
+				0EB619012F03FC2700BBAB63 /* GoKartApp.swift in Sources */,
+				98B3546A2F0CF0E3002C4DEA /* ProductService.swift in Sources */,
+				98B354702F0D0216002C4DEA /* ProductDetailView.swift in Sources */,
+				987867652F0E709B008656E1 /* MockUrlProtocol.swift in Sources */,
+				98B354752F0D0284002C4DEA /* ReviewCard.swift in Sources */,
+				98F7044F2F0CE3AD0029273C /* Constants.swift in Sources */,
+				98F704512F0CEC760029273C /* ProductModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98F8D9932F0E4A0500889499 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				98A317732F0FABEF001A5EAF /* CartviewModel.swift in Sources */,
+				98A317702F0FAA97001A5EAF /* GoKartTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98F8D9A02F0E4A2D00889499 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		98F8D99C2F0E4A0500889499 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0EB618E52F03FB6600BBAB63 /* GoKart */;
+			targetProxy = 98F8D99B2F0E4A0500889499 /* PBXContainerItemProxy */;
+		};
+		98F8D9AB2F0E4A2D00889499 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0EB618E52F03FB6600BBAB63 /* GoKart */;
+			targetProxy = 98F8D9AA2F0E4A2D00889499 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0EB618EF2F03FB6800BBAB63 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = K4LN75BA65;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0EB618F02F03FB6800BBAB63 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = K4LN75BA65;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0EB618F22F03FB6800BBAB63 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LYQCZ3979K;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jasmin.GoKart;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0EB618F32F03FB6800BBAB63 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LYQCZ3979K;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jasmin.GoKart;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		98F8D99D2F0E4A0500889499 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LYQCZ3979K;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jasmin.GoKartTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoKart.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GoKart";
+			};
+			name = Debug;
+		};
+		98F8D99E2F0E4A0500889499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LYQCZ3979K;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jasmin.GoKartTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoKart.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GoKart";
+			};
+			name = Release;
+		};
+		98F8D9AD2F0E4A2D00889499 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LYQCZ3979K;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jasmin.GoKartUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GoKart;
+			};
+			name = Debug;
+		};
+		98F8D9AE2F0E4A2D00889499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LYQCZ3979K;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jasmin.GoKartUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GoKart;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0EB618E12F03FB6500BBAB63 /* Build configuration list for PBXProject "GoKart" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0EB618EF2F03FB6800BBAB63 /* Debug */,
+				0EB618F02F03FB6800BBAB63 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0EB618F12F03FB6800BBAB63 /* Build configuration list for PBXNativeTarget "GoKart" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0EB618F22F03FB6800BBAB63 /* Debug */,
+				0EB618F32F03FB6800BBAB63 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		98F8D99F2F0E4A0500889499 /* Build configuration list for PBXNativeTarget "GoKartTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98F8D99D2F0E4A0500889499 /* Debug */,
+				98F8D99E2F0E4A0500889499 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		98F8D9AC2F0E4A2D00889499 /* Build configuration list for PBXNativeTarget "GoKartUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98F8D9AD2F0E4A2D00889499 /* Debug */,
+				98F8D9AE2F0E4A2D00889499 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0EB618DE2F03FB6500BBAB63 /* Project object */;
+}
